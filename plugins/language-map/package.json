@@ -1,0 +1,21 @@
+{
+  "name": "@sync-rate/plugin-language-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Visualize languages from the Code Map and where they sit in architecture.",
+  "exports": {
+    ".": "./src/plugin.ts",
+    "./dashboard": "./src/dashboard.tsx"
+  },
+  "dependencies": {
+    "@sync-rate/plugin-sdk": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

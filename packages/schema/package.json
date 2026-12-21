@@ -1,0 +1,54 @@
+{
+  "name": "@sync-rate/schema",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sync Rate graph types, validation, search, and dataflow helpers.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "default": "./dist/types.js"
+    },
+    "./graphSchema": {
+      "types": "./dist/graphSchema.d.ts",
+      "default": "./dist/graphSchema.js"
+    },
+    "./graphSearch": {
+      "types": "./dist/graphSearch.d.ts",
+      "default": "./dist/graphSearch.js"
+    },
+    "./dataflow": {
+      "types": "./dist/dataflow/index.d.ts",
+      "default": "./dist/dataflow/index.js"
+    },
+    "./maps": {
+      "types": "./dist/maps.d.ts",
+      "default": "./dist/maps.js"
+    },
+    "./changes": {
+      "types": "./dist/changes.d.ts",
+      "default": "./dist/changes.js"
+    },
+    "./uiKinds": {
+      "types": "./dist/uiKinds.d.ts",
+      "default": "./dist/uiKinds.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "fuse.js": "^7.1.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.1.0"
+  }
+}

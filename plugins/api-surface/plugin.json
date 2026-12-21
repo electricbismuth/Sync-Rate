@@ -1,0 +1,17 @@
+{
+  "id": "sync-rate.api-surface",
+  "name": "API surface",
+  "version": "0.1.0",
+  "entry": "./src/plugin.ts",
+  "dashboard": "./src/dashboard.tsx",
+  "mount": "api-surface",
+  "viewId": "api",
+  "graphKind": "api-surface",
+  "dataFile": "api-surface.json",
+  "syncPhase": {
+    "id": "api-surface",
+    "label": "API surface",
+    "hint": "Agent maps HTTP/RPC endpoints from the Code Map",
+    "mode": "agent"
+  }
+}

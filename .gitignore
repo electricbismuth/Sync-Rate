@@ -1,0 +1,10 @@
+node_modules
+dist
+*.duckdb
+*.duckdb.wal
+.DS_Store
+.env
+.sync-rate/
+coverage
+*.tsbuildinfo
+.ebgh_token

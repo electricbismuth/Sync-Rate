@@ -1,0 +1,204 @@
+/* 8-bit forest: brown wood/earth backdrop with green letters for clear contrast. */
+
+[data-graphic="bitforest"] {
+  --color-root: #3a2416;
+  --color-surface: #4a2e1a;
+  --color-elevated: #5a3a22;
+  --color-panel: #402818;
+  --color-accent: #6fdc4a;
+  --color-accent-dim: #4fb832;
+  --color-accent-bright: #9cff70;
+  --color-text-primary: #b8ff7a;
+  --color-text-secondary: #8fe85a;
+  --color-text-muted: #6fc44a;
+  --color-border-subtle: rgba(120, 72, 36, 0.65);
+  --color-border-medium: rgba(184, 255, 122, 0.35);
+  --color-on-accent: #1a1008;
+}
+
+[data-graphic="bitforest"] body,
+[data-graphic="bitforest"] #root {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(90, 56, 28, 0.55), transparent 48%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.08) 0 3px,
+      transparent 3px 9px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 200, 120, 0.04) 0 2px,
+      transparent 2px 6px
+    ),
+    linear-gradient(180deg, #4a2e1a 0%, #2e1a10 45%, #3a2416 100%);
+  color: var(--color-text-primary);
+  image-rendering: pixelated;
+}
+
+[data-graphic="bitforest"] .sr-gui-header {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #6a4228 0 10px,
+      #5a3620 10px 20px
+    ),
+    #5a3a22;
+  color: #b8ff7a;
+  border-bottom: 4px solid #1a1008;
+  box-shadow:
+    inset 0 -4px 0 #8a5a34,
+    0 4px 0 #120a06;
+  font-smooth: never;
+  -webkit-font-smoothing: none;
+}
+
+[data-graphic="bitforest"] .sr-hud,
+[data-graphic="bitforest"] .glass {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(160, 100, 50, 0.25), transparent 40%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(70, 42, 22, 0.55) 0 8px,
+      rgba(56, 34, 18, 0.55) 8px 16px
+    ),
+    linear-gradient(180deg, #5a3a22f5, #3a2416fa);
+  color: #b8ff7a;
+  border: 4px solid #8a5a34;
+  border-radius: 0;
+  box-shadow:
+    inset 0 0 0 2px #c48a4e,
+    inset 0 0 36px rgba(20, 10, 4, 0.35),
+    4px 4px 0 #120a06;
+  backdrop-filter: none;
+}
+
+[data-graphic="bitforest"] .sr-hud {
+  border-left: 6px solid #6a4228;
+  box-shadow:
+    inset 4px 0 0 #c48a4e,
+    inset 0 0 48px rgba(20, 10, 4, 0.4),
+    -2px 0 0 #1a1008;
+}
+
+[data-graphic="bitforest"] .sr-node {
+  position: relative;
+  border-radius: 18px 18px 18px 4px;
+  border: 3px solid #c48a4e;
+  background: linear-gradient(180deg, #5a3a22, #3a2416) !important;
+  color: #b8ff7a !important;
+  box-shadow:
+    3px 3px 0 #120a06,
+    inset 0 0 0 2px #7a4e2c;
+}
+
+[data-graphic="bitforest"] .sr-node .text-text-primary,
+[data-graphic="bitforest"] .sr-node .text-sm,
+[data-graphic="bitforest"] .sr-node .font-medium,
+[data-graphic="bitforest"] .sr-node .font-semibold {
+  color: #c8ff90 !important;
+}
+[data-graphic="bitforest"] .sr-node .text-text-secondary {
+  color: #9aef5c !important;
+}
+[data-graphic="bitforest"] .sr-node .text-text-muted {
+  color: #7ed948 !important;
+}
+[data-graphic="bitforest"] .sr-node .text-accent {
+  color: #9cff70 !important;
+}
+
+[data-graphic="bitforest"] .sr-node::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  bottom: -10px;
+  width: 14px;
+  height: 14px;
+  background: #3a2416;
+  border-right: 3px solid #c48a4e;
+  border-bottom: 3px solid #c48a4e;
+  transform: rotate(45deg);
+  box-shadow: 2px 2px 0 #120a06;
+  pointer-events: none;
+}
+
+/* Proposed adds: dashed lime border so new nodes are easy to spot on Flows / Code Map. */
+[data-graphic="bitforest"] .sr-node.sr-mark-proposed-add {
+  border: 3px dashed #9cff4a !important;
+  background: linear-gradient(180deg, #2e6018, #1a3a0c) !important;
+  box-shadow:
+    0 0 0 3px #4fb832,
+    3px 3px 0 #120a06,
+    inset 0 0 0 2px #6ad040 !important;
+}
+[data-graphic="bitforest"] .sr-node.sr-mark-proposed-add::after {
+  border-right-color: #9cff4a;
+  border-bottom-color: #9cff4a;
+  background: #1a3a0c;
+}
+
+[data-graphic="bitforest"] .react-flow__edge-path {
+  stroke: #7ed957 !important;
+  stroke-width: 3.4px !important;
+  stroke-linecap: round;
+  stroke-dasharray: 2 10 6 8;
+  filter:
+    drop-shadow(0 0 1px #1a1008)
+    drop-shadow(0 1px 0 #2a180c);
+  animation: sr-bitforest-vine 2.8s steps(8) infinite;
+}
+
+@keyframes sr-bitforest-vine {
+  to { stroke-dashoffset: -52; }
+}
+
+[data-graphic="bitforest"] .sr-btn {
+  border-radius: 0;
+  border: 3px solid #1a1008;
+  background: #6a4228;
+  color: #b8ff7a;
+  box-shadow: 3px 3px 0 #120a06;
+  image-rendering: pixelated;
+}
+
+[data-graphic="bitforest"] .sr-btn:hover {
+  background: #7a5234;
+  color: #d4ff9a;
+}
+
+[data-graphic="bitforest"] .sr-btn-accent,
+[data-graphic="bitforest"] .sr-btn[aria-pressed="true"],
+[data-graphic="bitforest"] .sr-choice-on {
+  border-radius: 0;
+  border: 3px solid #1a1008;
+  background: #4fb832;
+  color: #102008;
+  box-shadow: 3px 3px 0 #120a06;
+  font-weight: 600;
+}
+
+/* Settings graphic-theme cards sit on elevated surfaces — keep green-on-brown there too. */
+[data-graphic="bitforest"] [data-testid="graphic-theme-settings"] .sr-btn,
+[data-graphic="bitforest"] [data-testid="theme-settings"] .sr-btn,
+[data-graphic="bitforest"] [data-testid="audio-settings"] .sr-btn {
+  background: #5a3a22;
+  color: #b8ff7a;
+  border-color: #8a5a34;
+}
+
+[data-graphic="bitforest"] [data-testid="graphic-theme-settings"] .sr-btn[aria-pressed="true"],
+[data-graphic="bitforest"] [data-testid="theme-settings"] .sr-btn[aria-pressed="true"],
+[data-graphic="bitforest"] [data-testid="audio-settings"] .sr-btn[aria-pressed="true"],
+[data-graphic="bitforest"] [data-testid="graphic-theme-settings"] .sr-choice-on,
+[data-graphic="bitforest"] [data-testid="theme-settings"] .sr-choice-on,
+[data-graphic="bitforest"] [data-testid="audio-settings"] .sr-choice-on {
+  background: #4fb832;
+  color: #102008;
+  border-color: #1a1008;
+}
+
+[data-graphic="bitforest"] [data-testid="graphic-theme-bitforest"] {
+  background: #4a2e1a !important;
+  border-color: #6fdc4a !important;
+  color: #b8ff7a;
+}

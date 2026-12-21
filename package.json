@@ -1,0 +1,19 @@
+{
+  "name": "sync-rate",
+  "private": true,
+  "type": "module",
+  "description": "Sync Rate — plan with maps, build with an AI agent. Local dashboard + Node sidecar + DuckDB graph store.",
+  "packageManager": "pnpm@10.6.2",
+  "scripts": {
+    "prepare": "pnpm --filter @sync-rate/schema build && pnpm --filter @sync-rate/plugin-sdk build && pnpm --filter @sync-rate/analyzer build && pnpm --filter @sync-rate/graph-store build",
+    "build": "pnpm -r build",
+    "dev": "pnpm --filter @sync-rate/sidecar dev",
+    "dev:dashboard": "pnpm --filter @sync-rate/dashboard dev",
+    "dev:all": "pnpm --filter @sync-rate/sidecar dev & pnpm --filter @sync-rate/dashboard dev",
+    "test": "pnpm -r test",
+    "lint": "echo 'lint TBD'"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

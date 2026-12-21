@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@source "./**/*.{ts,tsx,js,jsx,html}";
+@source "../index.html";
+
+@theme {
+  --color-root: #0b1220;
+  --color-surface: #121a2b;
+  --color-elevated: #1a2438;
+  --color-panel: #101827;
+  --color-accent: #3d9bfd;
+  --color-accent-dim: #2f7fd4;
+  --color-accent-bright: #6bb3ff;
+  --color-text-primary: #e8eef8;
+  --color-text-secondary: #93a4bd;
+  --color-text-muted: #7b8ba3;
+  --color-border-subtle: rgba(61, 155, 253, 0.12);
+  --color-border-medium: rgba(61, 155, 253, 0.25);
+  --color-node-file: #4f8fbf;
+  --color-node-function: #3ecf8e;
+  --color-node-class: #8b7cf6;
+  --color-node-module: #d2b48c;
+  --color-node-flow: #ff6b4a;
+  --glass-bg: rgba(16, 24, 39, 0.88);
+  --glass-border: rgba(61, 155, 253, 0.12);
+  --font-sans: "Cascadia Code", Arial, Inconsolata, sans-serif;
+  --font-serif: Arial, Helvetica, sans-serif;
+  --font-mono: "Cascadia Code", Inconsolata, "Courier New", monospace;
+  --font-heading: "Cascadia Code", Arial, Inconsolata, sans-serif;
+  --color-on-accent: #071018;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-root);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-heading { font-family: var(--font-heading); }
+.text-on-accent { color: var(--color-on-accent); }
+
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(12px);
+}
+
+/* Map controls, mini-map, and link labels follow the theme so icons and text stay readable. */
+.react-flow {
+  --xy-controls-button-background-color: var(--color-panel);
+  --xy-controls-button-background-color-hover: var(--color-elevated);
+  --xy-controls-button-color: var(--color-text-primary);
+  --xy-controls-button-color-hover: var(--color-accent-bright);
+  --xy-controls-button-border-color: var(--color-border-medium);
+  --xy-controls-box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --xy-minimap-background-color: var(--color-panel);
+  --xy-minimap-mask-background-color: rgba(0, 0, 0, 0.45);
+  --xy-minimap-mask-stroke-color: var(--color-accent);
+  --xy-minimap-mask-stroke-width: 2;
+  --xy-minimap-node-background-color: var(--color-text-muted);
+  --xy-minimap-node-stroke-color: transparent;
+  --xy-edge-label-background-color: var(--color-elevated);
+  --xy-edge-label-color: var(--color-text-primary);
+  --xy-attribution-background-color: transparent;
+}
+
+[data-theme="light"] .react-flow {
+  --xy-controls-box-shadow: 0 2px 8px rgba(15, 23, 42, 0.15);
+  --xy-minimap-mask-background-color: rgba(15, 23, 42, 0.12);
+}
+
+.react-flow__controls {
+  border: 1px solid var(--color-border-medium);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  width: 30px;
+  height: 30px;
+}
+
+.react-flow__controls-button svg {
+  fill: currentColor;
+  max-width: 14px;
+  max-height: 14px;
+}
+
+.react-flow__controls-button.sr-active {
+  color: var(--color-accent-bright);
+  background: color-mix(in srgb, var(--color-accent) 22%, var(--color-panel));
+}
+
+.react-flow__controls-button.sr-gap {
+  border-top: 2px solid var(--color-border-medium);
+}
+
+.react-flow__minimap {
+  border: 1px solid var(--color-border-medium);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.react-flow__edge-textbg {
+  fill: var(--color-elevated);
+}
+
+.react-flow__edge-text {
+  fill: var(--color-text-primary);
+}

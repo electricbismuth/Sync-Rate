@@ -1,0 +1,45 @@
+Source-Available License with Hosting Restriction 
+
+Copyright (c) 2026 Wan Wen 
+
+1. Grant
+
+Subject to this License, you may use, copy, modify, and redistribute the Software for any Permitted Purpose.
+
+2. Permitted Purpose
+
+Any purpose that is not a Prohibited Purpose, including personal use, education, research, internal business use, and professional services provided to a client who is using the Software under this License.
+
+3. Prohibited Purposes
+
+(a) Competing Use: making the Software available to others in a commercial product or service that substitutes for the Software or offers the same or substantially similar functionality.
+
+(b) Public Hosting: making the Software, or its functionality, accessible over a network to anyone outside your own household or organization, whether free or paid. This includes SaaS, APIs, hosted demos, and managed services. Private use by you or your own organization's members is allowed.
+
+4. Redistribution
+
+You may redistribute the Software or your modifications only under this License, with this notice and the copyright line intact, and with your changes clearly marked.
+
+5. Commercial and Hosting Licenses
+
+Uses outside Section 2 require a separate written license from the copyright holder.
+
+6. Future License
+
+On the third anniversary of the date each version was first made available, that version is also licensed to you under the MIT License. The release date of each version is the date of its tagged release or changelog entry in the project's official repository.
+
+7. Contributions
+
+If you submit a contribution to the Software's repository, you grant the copyright holder a perpetual, irrevocable, worldwide, royalty-free license to use, modify, and sublicense it, including for commercial purposes.
+
+8. Termination
+
+Your rights under this License end automatically if you violate it. They are reinstated if you cure the violation within 30 days of notice from the copyright holder.
+
+9. No Warranty; Limitation of Liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+10. Trademarks
+
+No trademark rights are granted under this License.

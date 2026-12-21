@@ -1,0 +1,17 @@
+{
+  "id": "sync-rate.security-posture",
+  "name": "Security posture",
+  "version": "0.1.0",
+  "entry": "./src/plugin.ts",
+  "dashboard": "./src/dashboard.tsx",
+  "mount": "security-posture",
+  "viewId": "security",
+  "graphKind": "security-posture",
+  "dataFile": "security-posture.json",
+  "syncPhase": {
+    "id": "security-posture",
+    "label": "Security posture",
+    "hint": "Agent lists built-in security features, how they work, and recommendations (no CVE scan)",
+    "mode": "agent"
+  }
+}

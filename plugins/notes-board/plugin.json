@@ -1,0 +1,17 @@
+{
+  "id": "sync-rate.notes-board",
+  "name": "Notes board",
+  "version": "0.1.0",
+  "entry": "./src/plugin.ts",
+  "dashboard": "./src/dashboard.tsx",
+  "mount": "notes-board",
+  "viewId": "notes",
+  "graphKind": "notes",
+  "dataFile": "notes.json",
+  "syncPhase": {
+    "id": "notes",
+    "label": "Notes",
+    "hint": "Writes a starter notes.json (you can also add notes in the Notes tab)",
+    "mode": "skeleton"
+  }
+}

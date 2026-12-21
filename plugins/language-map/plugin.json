@@ -1,0 +1,11 @@
+{
+  "id": "sync-rate.language-map",
+  "name": "Language map",
+  "version": "0.1.0",
+  "entry": "./src/plugin.ts",
+  "dashboard": "./src/dashboard.tsx",
+  "mount": "language-map",
+  "viewId": "languages",
+  "graphKind": "language-map",
+  "dataFile": "language-map.json"
+}
