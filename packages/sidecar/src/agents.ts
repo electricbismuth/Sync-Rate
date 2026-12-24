@@ -1,14 +1,13 @@
 /**
  * Agent platform registry for Sync Rate.
- * Cursor, Claude Code, ChatGPT/Codex, Gemini CLI, and Antigravity.
+ * Cursor, Claude Code, ChatGPT/Codex, and Antigravity.
  */
-export type AgentProviderId = "cursor" | "claude" | "codex" | "gemini" | "antigravity";
+export type AgentProviderId = "cursor" | "claude" | "codex" | "antigravity";
 
 export const AGENT_PROVIDER_IDS: readonly AgentProviderId[] = [
   "cursor",
   "claude",
   "codex",
-  "gemini",
   "antigravity",
 ] as const;
 
@@ -100,27 +99,6 @@ export const AGENT_PROVIDERS: Record<AgentProviderId, ProviderDefinition> = {
     statusArgs: ["login", "status"],
     acceptsLoginInput: false,
     authHint: "Run `codex login` in a terminal, or set OPENAI_API_KEY.",
-  },
-  gemini: {
-    id: "gemini",
-    label: "Gemini CLI",
-    shortLabel: "Gemini",
-    description: "Google Gemini CLI for coding agents.",
-    binNames: ["gemini"],
-    binEnv: ["SYNC_RATE_GEMINI_BIN"],
-    installCommand: "npm install -g @google/gemini-cli",
-    docsUrl: "https://github.com/google-gemini/gemini-cli",
-    defaultModel: "default",
-    staticModels: [
-      { id: "default", label: "Default (Gemini picks)" },
-      { id: "gemini-2.5-pro", label: "gemini-2.5-pro" },
-      { id: "gemini-2.5-flash", label: "gemini-2.5-flash" },
-    ],
-    loginArgs: [],
-    logoutArgs: [],
-    statusArgs: ["--version"],
-    acceptsLoginInput: false,
-    authHint: "Run `gemini` once in a terminal and sign in, or set GEMINI_API_KEY.",
   },
   antigravity: {
     id: "antigravity",

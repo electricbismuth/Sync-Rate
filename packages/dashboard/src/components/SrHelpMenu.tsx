@@ -5,6 +5,7 @@ import {
   REPO_URL,
   SYNC_RATE_VERSION,
   hasHelpNotice,
+  isNewerVersion,
   parseHelpFeed,
   readHelpSeen,
   writeHelpSeen,
@@ -66,7 +67,7 @@ export default function SrHelpMenu() {
   };
 
   const announcement = feed?.announcement;
-  const newer = Boolean(feed?.version && feed.version !== SYNC_RATE_VERSION);
+  const newer = isNewerVersion(feed?.version, SYNC_RATE_VERSION);
 
   return (
     <div className="relative" ref={box}>

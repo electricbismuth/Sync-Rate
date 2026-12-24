@@ -214,7 +214,7 @@ export default function SrStartup() {
           >
             <div className="text-[11px] uppercase tracking-wide text-amber-200/90">Set up an AI coding CLI</div>
             <p className="text-xs text-text-secondary">
-              Sync Rate drives an agent CLI on your machine (Cursor, Claude Code, Codex, Gemini, or Antigravity). Install one,
+              Sync Rate drives an agent CLI on your machine (Cursor, Claude Code, Codex, or Antigravity). Install one,
               sign in once in a terminal, then after you open a project choose it under <span className="font-medium">Settings → Agent</span>.
             </p>
             {installedProviders.length > 0 ? (

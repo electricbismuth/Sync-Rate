@@ -1,6 +1,6 @@
 {
   "name": "@sync-rate/plugin-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Plugin API for Sync Rate dashboard views, layouts, and node contributions.",
   "main": "dist/index.js",

@@ -1,6 +1,6 @@
 /** Parse and compare the Electric Bismuth Sync Rate feed. Offline-safe. */
 
-export const SYNC_RATE_VERSION = "0.1.0";
+export const SYNC_RATE_VERSION = "0.1.1";
 export const HELP_FEED_URL = "https://electricbismuth.com/feed/syncrate.json";
 export const HELP_SEEN_KEY = "sync-rate.help.seen";
 export const REPO_URL = "https://github.com/electricbismuth/Sync-Rate";

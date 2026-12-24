@@ -59,6 +59,7 @@ describe("help notices", () => {
   it("flags a newer remote version", () => {
     expect(isNewerVersion("0.2.0", "0.1.0")).toBe(true);
     expect(isNewerVersion("0.1.0", "0.1.0")).toBe(false);
+    expect(isNewerVersion("0.1.0", "0.1.1")).toBe(false);
     expect(hasHelpNotice({ version: "0.2.0" }, {}, "0.1.0")).toBe(true);
     expect(hasHelpNotice({ version: "0.2.0" }, { version: "0.2.0" }, "0.1.0")).toBe(false);
   });

@@ -3,7 +3,7 @@
   "private": true,
   "displayName": "Sync Rate",
   "description": "Sync Rate dashboard UI (Vite + React). APIs live in @sync-rate/sidecar.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -124,7 +124,6 @@ Sync Rate drives AI coding agent CLIs that you install and sign in to yourself. 
 | **Cursor CLI** (default) | `agent` / `cursor-agent` | Auto |
 | **Claude (Claude Code CLI)** | `claude` | Default, Sonnet, Opus, Haiku |
 | **ChatGPT (Codex CLI)** | `codex` | Default, gpt-5.3-codex, gpt-5.2 |
-| **Gemini CLI** | `gemini` | Default, gemini-2.5-pro, gemini-2.5-flash |
 | **Antigravity CLI** | `agy` | Default |
 
 Ask mode is always read-only. For Sync up and Build you can set the agent's access to Read, Write, or Full.

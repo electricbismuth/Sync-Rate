@@ -17,7 +17,7 @@ Simple meanings for words you will see in Sync Rate.
 | **Lineage** | A trail that shows where a value comes from and where it goes through the code. |
 | **Sync up** | The action that builds or refreshes the maps from your project. |
 | **Code-first scan** | The first part of Sync up. Sync Rate reads the code itself and builds the Code Map. It uses no AI tokens. |
-| **Agent** | The AI coding helper Sync Rate drives, such as Cursor, Claude Code, Codex, Gemini, or Antigravity. |
+| **Agent** | The AI coding helper Sync Rate drives, such as Cursor, Claude Code, Codex, or Antigravity. |
 | **Agent phase** | A part of Sync up where the agent builds a map, such as Flows or Feature Trace. |
 | **Ask** | The read-only agent mode for questions. |
 | **Build** | The agent mode where changes are proposed, reviewed, and then written into the code. |

@@ -55,7 +55,7 @@ export interface AgentRunHandle {
 }
 
 const AUTH_RE =
-  /authentication required|not (logged|signed) in|please (log|sign) ?in|login required|unauthori[sz]ed|invalid api key|api key not (found|set)|GEMINI_API_KEY|OPENAI_API_KEY|ANTHROPIC_API_KEY|auth(entication)? (failed|error)/i;
+  /authentication required|not (logged|signed) in|please (log|sign) ?in|login required|unauthori[sz]ed|invalid api key|api key not (found|set)|OPENAI_API_KEY|ANTHROPIC_API_KEY|auth(entication)? (failed|error)/i;
 
 const EXTRA_BIN_DIRS = [
   path.join(os.homedir(), ".local", "bin"),
@@ -129,15 +129,6 @@ export function buildAgentArgs(
       if (model) args.push("-m", model);
       args.push(prompt);
       return { args, env: {} };
-    }
-    case "gemini": {
-      // auto_edit = file edits only (shell still prompts / is omitted headless).
-      // Gemini has no sandboxed middle mode — shell needs full → yolo.
-      // --yolo and --approval-mode cannot be combined; yolo also turns on the sandbox by default.
-      const approval = access === "read" ? "default" : access === "full" ? "yolo" : "auto_edit";
-      const args = ["--prompt", prompt, "--output-format", "stream-json", "--approval-mode", approval];
-      if (model) args.push("--model", model);
-      return { args, env: { GEMINI_CLI_TRUST_WORKSPACE: "true" } };
     }
     case "antigravity": {
       // Sync Rate writes proposal/sync JSON under `.sync-rate/` (a leading-dot path).
@@ -245,40 +236,6 @@ function normalizeCodex(msg: Record<string, unknown>): AgentEvent[] {
   return out;
 }
 
-function makeGeminiNormalizer(): Normalizer {
-  const toolNames = new Map<string, string>();
-  return (msg) => {
-    const out: AgentEvent[] = [];
-    const type = str(msg.type);
-    if (type === "init") out.push({ kind: "init", sessionId: str(msg.session_id), model: str(msg.model) });
-    else if (type === "message") {
-      if (msg.role !== "user" && str(msg.content)) out.push({ kind: "text", text: String(msg.content) });
-    } else if (type === "tool_use") {
-      const name = str(msg.tool_name) ?? "tool";
-      if (str(msg.tool_id)) toolNames.set(String(msg.tool_id), name);
-      out.push({ kind: "tool", name, status: "started" });
-    } else if (type === "tool_result") {
-      const name = toolNames.get(str(msg.tool_id) ?? "") ?? "tool";
-      const failed = msg.status === "error";
-      out.push({ kind: "tool", name, status: failed ? "failed" : "done", detail: failed ? str(obj(msg.error).message) : undefined });
-    } else if (type === "error") {
-      out.push({ kind: "error", message: str(msg.message) ?? "gemini error" });
-    } else if (type === "result") {
-      const stats = obj(msg.stats);
-      out.push({
-        kind: "usage",
-        inputTokens: num(stats.input_tokens),
-        outputTokens: num(stats.output_tokens),
-        totalTokens: num(stats.total_tokens),
-      });
-      const ok = msg.status !== "error";
-      if (!ok) out.push({ kind: "error", message: str(obj(msg.error).message) ?? "gemini run failed" });
-      out.push({ kind: "result", ok, text: str(msg.response) ?? "" });
-    }
-    return out;
-  };
-}
-
 function makeAntigravityNormalizer(): Normalizer {
   const toolSteps = new Set<number>();
   return (msg) => {
@@ -326,7 +283,6 @@ function makeAntigravityNormalizer(): Normalizer {
 
 function normalizerFor(provider: AgentProviderId): Normalizer {
   if (provider === "codex") return normalizeCodex;
-  if (provider === "gemini") return makeGeminiNormalizer();
   if (provider === "antigravity") return makeAntigravityNormalizer();
   return normalizeCursorOrClaude;
 }

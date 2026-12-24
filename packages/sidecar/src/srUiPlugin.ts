@@ -7,7 +7,7 @@ import type { SyncRatePlugin } from "@sync-rate/plugin-sdk";
 export const uiCanvasPlugin: SyncRatePlugin = {
   id: "sync-rate.ui-canvas",
   name: "UI view",
-  version: "0.1.0",
+  version: "0.1.1",
   contributeViews: () => [
     {
       id: "ui",

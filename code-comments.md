@@ -360,7 +360,7 @@ Comments: 87
 - line 1
     *
      * Agent platform registry for Sync Rate.
-     * Cursor, Claude Code, ChatGPT/Codex, Gemini CLI, and Antigravity.
+     * Cursor, Claude Code, ChatGPT/Codex, and Antigravity.
      
 
 - line 35
@@ -380,9 +380,6 @@ Comments: 87
 
 - line 74
     * Env override first, then PATH, then common per-user install folders. 
-
-- line 129
-     --yolo and --approval-mode cannot be combined; yolo also turns on the sandbox by default.
 
 - line 160
     * Cursor and Claude Code share the system / assistant / user / result envelope. 

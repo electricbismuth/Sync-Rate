@@ -1,6 +1,6 @@
 {
   "name": "@sync-rate/sidecar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Sync Rate Node sidecar: HTTP API, DuckDB graphs, agents, plugins.",
   "bin": {

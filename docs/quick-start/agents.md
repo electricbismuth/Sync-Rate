@@ -2,7 +2,7 @@
 
 **In plain words:** Sync Rate uses an AI coding agent that you install on your computer. **Ask** answers questions. **Build** plans changes on the maps, waits for you to accept them, and then writes the code. Full steps: [Use the Agent: Ask and Build](../guide/08-agent-ask-build.md) and [Voice modes](../guide/09-voice-modes.md).
 
-Sync Rate drives an AI coding CLI on your machine. Supported platforms include **Cursor**, **Claude Code**, **ChatGPT (Codex)**, **Gemini**, and **Antigravity**. The start screen reminds you to install and sign in on first launch.
+Sync Rate drives an AI coding CLI on your machine. Supported platforms are **Cursor**, **Claude Code**, **ChatGPT (Codex)**, and **Antigravity**. The start screen reminds you to install and sign in on first launch.
 
 ## Setup
 

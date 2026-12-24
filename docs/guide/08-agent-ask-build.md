@@ -12,7 +12,6 @@
 | Cursor CLI | `agent --version` | `agent login` |
 | Claude Code CLI | `claude --version` | `claude auth login` |
 | ChatGPT (Codex CLI) | `codex --version` | `codex login` |
-| Gemini CLI | `gemini --version` | Run `gemini` once and sign in |
 | Antigravity CLI | `agy --version` | Run `agy` once and sign in |
 
 - [ ] In Sync Rate, open **Settings → Agent**, choose the **Platform**, pick a model, and set the **Default permission** (Read / plan only, Write (recommended), or Full access).
@@ -26,7 +25,6 @@ The first time you open Sync Rate, the start screen shows a short **Set up an AI
 | Antigravity | `--dangerously-skip-permissions` (needed so writes under `.sync-rate/` work headlessly) | `--dangerously-skip-permissions` |
 | Claude Code | `--permission-mode auto` | `bypassPermissions` |
 | Codex | `workspace-write` sandbox (local commands OK; network may still ask) | `danger-full-access` |
-| Gemini | `auto_edit` (file edits only — shell still needs approval) | `yolo` |
 | Cursor | default workspace trust | `--force` + sandbox disabled |
 
 If an agent run stops waiting for approval, switch that run (or Settings) to **Full access**.

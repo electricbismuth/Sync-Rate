@@ -1,6 +1,6 @@
 {
   "name": "@sync-rate/graph-store",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "DuckDB-backed Sync Rate graph store with JSON import/export.",
   "main": "dist/index.js",

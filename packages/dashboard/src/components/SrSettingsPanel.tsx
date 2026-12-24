@@ -17,7 +17,7 @@ const ACCESS_OPTIONS: Array<{ id: AgentAccess; label: string; hint: string }> = 
   {
     id: "write",
     label: "Write (recommended)",
-    hint: "Edit files and run routine tools headlessly (Claude auto / Codex workspace-write). Antigravity Write skips permission prompts so it can write under .sync-rate/. Gemini Write is file edits only — use Full access if Gemini must run shell commands.",
+    hint: "Edit files and run routine tools headlessly (Claude auto / Codex workspace-write). Antigravity Write skips permission prompts so it can write under .sync-rate/.",
   },
   { id: "full", label: "Full access", hint: "Auto-approve tools / wider sandbox — use carefully." },
 ];
@@ -116,11 +116,6 @@ export default function SrSettingsPanel() {
                   <p>Install: <span className="font-mono">{current.installCommand}</span></p>
                 )}
                 <p className="text-text-muted">Sign-in: {current.authHint}</p>
-                {current.id === "gemini" && (
-                  <p className="text-amber-200/90">
-                    Gemini Write auto-approves file edits only. For Sync up / Build steps that need shell commands, use Full access (yolo).
-                  </p>
-                )}
                 {current.id === "antigravity" && (
                   <p className="text-text-muted">
                     Write and Full both use <span className="font-mono">--dangerously-skip-permissions</span>. Antigravity blocks headless writes under hidden folders like <span className="font-mono">.sync-rate/</span>, which Sync Rate needs for proposal.json.
