@@ -12,6 +12,10 @@ With both human and AI locked onto the exact same plan, execution accelerates wi
 
 It runs entirely on your machine as a local app: maps for **features**, **architecture**, **UI**, and **user flows**, plus an agent that builds from that shared picture.
 
+<p align="center">
+  <img src="./docs/images/sync-rate-demo.gif" alt="Sync Rate demo: a 30-second tour of the maps and the agent" width="800">
+</p>
+
 ## Why Sync Rate
 
 Building a simple program with AI is easy. You describe it, the agent writes it, and it mostly works. Building a **complex product exactly the way you pictured it** is hard—unless you and the agent agree on the plan first.
